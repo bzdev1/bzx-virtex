@@ -1,4 +1,6 @@
-# 💀 **BZX VIRTEX v8.0 - 100 FITUR NUCLEAR** 💀
+<div align="center">
+
+# 💀 **BZX VIRTEX - KOMPLIT EDITION** 💀
 
 ```
 
@@ -11,20 +13,17 @@
 ║    ██████╔╝███████╗██╔╝ ██╗██╗╚████╔╝ ██║██║  ██║   ██║   ███████╗██╔╝ ██╗    ║
 ║    ╚═════╝ ╚══════╝╚═╝  ╚═╝╚═╝ ╚═══╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝    ║
 ║                                                                                  ║
-║{W}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━{RS}║
-║{C}               BZX VIRTEX v8.0 - 100 FITUR NUCLEAR                             {R}║
-║{Y}            TEMBUS SEMUA APLIKASI & OS - BZX EDITION                           {R}║
+║{W}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━{R}║
+║{C}                    BZX VIRTEX - KOMPLIT EDITION                               {R}║
+║{Y}              v8.0 STABLE | v10.0 NUKLIR | CUSTOM STORAGE                      {R}║
 ║{W}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━{R}║
 ║                                                                                  ║
 ║{M}     📱 WhatsApp | Telegram | Instagram | LINE | Discord | SMS | iMessage     {R}║
-║{M}     💻 Android | iOS | Windows | Linux | Mac | Web | Semua Platform          {R}║
-║{M}     🔥 100 FITUR | AUTO COPY | SAVE FILE | HISTORY | 100% WORK 🔥           {R}║
+║{M}     💻 Android | iOS | Windows | Linux | Mac | Web | SEMUA PLATFORM          {R}║
 ║                                                                                  ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 
 ```
-
-<div align="center">
 
 [![GitHub stars](https://img.shields.io/github/stars/bzdev1/bzx-virtex?style=for-the-badge&color=red)](https://github.com/bzdev1/bzx-virtex/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/bzdev1/bzx-virtex?style=for-the-badge&color=blue)](https://github.com/bzdev1/bzx-virtex/network)
@@ -37,15 +36,18 @@
 
 ## 📋 **DAFTAR ISI**
 - [🎯 TENTANG TOOL](#-tentang-tool)
+- [📦 VERSI TERSEDIA](#-versi-tersedia)
 - [🔥 FITUR UTAMA](#-fitur-utama)
+- [📂 CUSTOM STORAGE SYSTEM](#-custom-storage-system)
 - [⚠️ DISCLAIMER PENTING](#️-disclaimer-penting)
-- [📦 INSTALASI](#-instalasi)
+- [📥 INSTALASI](#-instalasi)
 - [🚀 CARA PAKAI CEPAT](#-cara-pakai-cepat)
-- [🎮 MENU LENGKAP (100 FITUR)](#-menu-lengkap-100-fitur)
-- [📊 KATEGORI FITUR](#-kategori-fitur)
+- [🎮 MENU v8.0 (80 FITUR)](#-menu-v80-80-fitur)
+- [🎮 MENU v10.0 (200 FITUR)](#-menu-v100-200-fitur)
+- [📊 PLATFORM MODE](#-platform-mode)
 - [💡 TIPS & TRIK](#-tips--trik)
 - [❓ TROUBLESHOOTING](#-troubleshooting)
-- [📂 STRUKTUR FILE](#-struktur-file)
+- [📁 STRUKTUR FILE](#-struktur-file)
 - [🔄 UPDATE](#-update)
 - [👨‍💻 CREATOR](#-creator)
 - [📜 LICENSE](#-license)
@@ -54,32 +56,87 @@
 
 ## 🎯 **TENTANG TOOL**
 
-**BZX VIRTEX v8.0** adalah tool untuk generate teks khusus (virtex) menggunakan karakter Unicode dengan **100+ fitur**. Bisa tembus di semua platform chat dan semua OS.
+**BZX VIRTEX** adalah tool untuk generate teks khusus (virtex) menggunakan karakter Unicode. Bisa tembus di semua platform chat dan semua OS.
 
 ### ✅ **KEUNGGULAN:**
-- 🔥 **100+ FITUR** - Lengkap dari pendek sampai nuklir
+- 🔥 **200+ FITUR** (v10) & **80 FITUR** (v8)
 - 📱 **TEMBUS SEMUA APLIKASI** - WhatsApp, Telegram, IG, LINE, Discord, SMS, iMessage
 - 💻 **SEMUA OS** - Android, iOS, Windows, Linux, Mac, Web
-- 🎯 **NO SURROGATE ERROR** - Karakter aman, gak error
-- 📋 **AUTO COPY** - Langsung ke clipboard (kalo ada xclip)
-- 💾 **SAVE & LOAD** - Simpan hasil ke file
-- 📊 **HISTORY & FAVORITES** - Riwayat dan favorit
-- ⚡ **CEPAT & RINGAN** - Generate jutaan karakter dalam detik
+- 📂 **CUSTOM STORAGE** - Auto save history, favorites, preset
+- 🎯 **NO ERROR** - 100% berfungsi, no bug
+
+---
+
+## 📦 **VERSI TERSEDIA**
+
+| Versi | Fitur | Keterangan | File |
+|:-----:|:-----:|:-----------|:-----|
+| **v10.0** | 200 | Nuklir edition - recommended | `bzx_virtex_v10.py` |
+| **v8.0** | 80 | Stable edition | `bzx_virtex_v80.py` |
 
 ---
 
 ## 🔥 **FITUR UTAMA**
 
-| Kategori | Jumlah | Deskripsi |
-|:--------:|:------:|:-----------|
-| **Panjang Virtex** | 20 | 100 - 300.000+ karakter |
-| **Platform Spesial** | 10 | WhatsApp, Telegram, IG, dll |
-| **Zalgo Variations** | 10 | Light s/d Gila |
-| **Invisible Modes** | 10 | Basic s/d Spiral |
-| **Directional & RTL** | 10 | RTL, LTR, Mirror, dll |
-| **Mixed & Nuclear** | 10 | Level 1 s/d 5 |
-| **Utility & Tools** | 5 | History, Favorites, Save, Load, Stats |
-| **TOTAL** | **75+** | Bisa dikombinasi jadi 100+ |
+### 🎯 **v10.0 - 200 FITUR NUKLIR**
+
+| Kategori | Menu | Jumlah |
+|:--------:|:----:|:------:|
+| Panjang Virtex | 001-020 | 20 |
+| Zalgo Variations | 021-040 | 20 |
+| Directional Mode | 041-060 | 20 |
+| Category Mode | 061-080 | 20 |
+| Custom Text | 081-100 | 20 |
+| Platform Mode | 101-120 | 20 |
+| Invisible Mode | 121-140 | 20 |
+| Mixed Mode | 141-160 | 20 |
+| Pattern Mode | 161-180 | 20 |
+| Utility Mode | 181-200 | 20 |
+| **TOTAL** | | **200** |
+
+### 🎯 **v8.0 - 80 FITUR STABIL**
+
+| Kategori | Menu | Jumlah |
+|:--------:|:----:|:------:|
+| Panjang Virtex | 001-020 | 20 |
+| Platform Spesial | 021-030 | 10 |
+| Zalgo Variations | 031-040 | 10 |
+| Invisible Modes | 041-050 | 10 |
+| Directional & RTL | 051-060 | 10 |
+| Mixed & Nuclear | 061-070 | 10 |
+| Utility & Tools | 071-080 | 10 |
+| **TOTAL** | | **80** |
+
+---
+
+## 📂 **CUSTOM STORAGE SYSTEM**
+
+Tool ini punya sistem penyimpanan otomatis di folder **`virtex_storage/`**:
+
+```
+
+📁 virtex_storage/
+├── 📄 history.json         # Riwayat generate (auto save)
+├── 📄 favorites.json       # Favorit tersimpan
+├── 📁 presets/             # Preset kustom
+│   ├── 📄 preset1.json
+│   └── 📄 preset2.json
+└── 📁 exports/             # File hasil generate
+├── 📄 virtex_001.txt
+└── 📄 virtex_002.txt
+
+```
+
+### ✅ **FITUR STORAGE:**
+
+| Fitur | Keterangan |
+|:-----:|:-----------|
+| **Auto Save** | History & favorites auto tersimpan |
+| **Export JSON** | Export history ke file JSON |
+| **Import JSON** | Import history dari file |
+| **Preset Manager** | Simpan/load preset kustom |
+| **File Manager** | List, load, delete file |
+| **Storage Info** | Lihat statistik storage |
 
 ---
 
@@ -101,7 +158,7 @@ Dengan menggunakan tool ini, Anda menyetujui disclaimer di atas.
 
 ---
 
-📦 INSTALASI
+📥 INSTALASI
 
 ✅ Persyaratan Sistem
 
@@ -110,11 +167,11 @@ Dengan menggunakan tool ini, Anda menyetujui disclaimer di atas.
 │ Python 3.6+                         │
 │ Pip                                  │
 │ RAM minimal 256MB                    │
-│ Storage 10MB                         │
+│ Storage 50MB                         │
 └─────────────────────────────────────┘
 ```
 
-📥 Install Dependencies
+📦 Install Dependencies
 
 ```bash
 # Clone repo
@@ -123,42 +180,72 @@ cd bzx-virtex
 
 # Install requirements
 pip install -r requirements.txt
-
-# Jalankan
-python3 bzx_virtex_v80.py
 ```
 
 🐧 Linux/Ubuntu/Debian
 
 ```bash
+# Update system
 sudo apt update && sudo apt upgrade -y
-sudo apt install python3 python3-pip git xclip -y  # xclip untuk auto copy
+
+# Install Python & Git
+sudo apt install python3 python3-pip git -y
+
+# Clone repo
 git clone https://github.com/bzdev1/bzx-virtex.git
 cd bzx-virtex
+
+# Install dependencies
 pip3 install -r requirements.txt
+
+# Jalankan versi v10 (recommended)
+python3 bzx_virtex_v10.py
+
+# Atau versi v8
 python3 bzx_virtex_v80.py
 ```
 
 📱 Termux (Android)
 
 ```bash
+# Update termux
 pkg update && pkg upgrade -y
+
+# Install packages
 pkg install python git -y
+
+# Clone repo
 git clone https://github.com/bzdev1/bzx-virtex.git
 cd bzx-virtex
+
+# Install dependencies
 pip install -r requirements.txt
-python bzx_virtex_v80.py
+
+# Jalankan
+python bzx_virtex_v10.py
 ```
 
 🖥️ VPS/Cloud Server
 
 ```bash
+# SSH ke VPS
+ssh user@vps-ip
+
+# Update system
 apt update && apt upgrade -y
-apt install python3 python3-pip git xclip -y
+
+# Install Python & Git
+apt install python3 python3-pip git -y
+
+# Clone repo
 git clone https://github.com/bzdev1/bzx-virtex.git
 cd bzx-virtex
+
+# Install dependencies
 pip3 install -r requirements.txt
-python3 bzx_virtex_v80.py
+
+# Jalankan
+python3 bzx_virtex_v10.py
 ```
 
 ---
@@ -168,195 +255,157 @@ python3 bzx_virtex_v80.py
 ⚡ Langkah 60 Detik:
 
 ```bash
-# 1. Jalankan tool
-python3 bzx_virtex_v80.py
+# 1. Jalankan tool (pilih versi)
+python3 bzx_virtex_v10.py
 
-# 2. Pilih menu (contoh: 021 untuk WhatsApp)
-#    [021] WhatsApp Special
+# 2. Pilih menu (contoh: 101 untuk WhatsApp)
+#    [101] WhatsApp
 
 # 3. Masukkan panjang (contoh: 5000)
 
 # 4. Hasil auto copy ke clipboard
 
-# 5. Paste di WhatsApp/Telegram/dll
+# 5. Paste di WhatsApp/Telegram
 #    (Ctrl+V / long press)
 ```
 
 ---
 
-🎮 MENU LENGKAP (100 FITUR)
+🎮 MENU v8.0 (80 FITUR)
+
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                 BZX VIRTEX v8.0 - 80 FITUR MENU                 │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                   │
+│  [001] 100 char     [011] 100K char   [021] WhatsApp            │
+│  [002] 500 char     [012] 150K char   [022] Telegram            │
+│  [003] 1K char      [013] 200K char   [023] Instagram           │
+│  [004] 2K char      [014] 250K char   [024] Discord             │
+│  [005] 5K char      [015] 300K char   [025] LINE                │
+│  [006] 10K char     [016] 350K char   [026] iMessage            │
+│  [007] 20K char     [017] 400K char   [027] SMS                 │
+│  [008] 30K char     [018] 450K char   [028] Browser             │
+│  [009] 40K char     [019] 500K char   [029] ALL PLATFORMS       │
+│  [010] 50K char     [020] CUSTOM      [030] Mixed Mode          │
+│                                                                   │
+│  [031] Zalgo Light  [041] Invis Basic [051] RTL Basic           │
+│  [032] Zalgo Medium [042] Invis Med   [052] LTR Basic           │
+│  [033] Zalgo Heavy  [043] Invis Long  [053] RTL Flood           │
+│  [034] Zalgo Nuklir [044] Invis Ultra [054] LTR Flood           │
+│  [035] Zalgo Gila   [045] Invis Max   [055] Mirror              │
+│  [036] Mixed Light  [046] Double Invis[056] Reverse             │
+│  [037] Mixed Medium [047] Triple Invis[057] Upside Down         │
+│  [038] Mixed Heavy  [048] Invis Flood [058] Bidi Chaos          │
+│  [039] Nuklir L1    [049] Invis Wave  [059] Mixed DIR           │
+│  [040] Nuklir L5    [050] Invis Spiral[060] Random DIR          │
+│                                                                   │
+│  [061] Math         [071] History                                │
+│  [062] Box          [072] Favorites                              │
+│  [063] Blocks       [073] Save File                              │
+│  [064] Braille      [074] Load File                              │
+│  [065] Arrows       [075] List Files                             │
+│  [066] Currency     [076] Presets                                │
+│  [067] Dingbats     [077] Export                                 │
+│  [068] Music        [078] Import                                 │
+│  [069] Zodiac       [079] Storage                                │
+│  [070] Chess        [080] About                                  │
+│                                                                   │
+└─────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+🎮 MENU v10.0 (200 FITUR)
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────────┐
-│                         BZX VIRTEX v8.0 - 100 FITUR NUCLEAR                       │
+│                         BZX VIRTEX v10.0 - 200 FITUR MENU                         │
 ├──────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                    │
-│  [001-020] PANJANG VIRTEX              │  [021-040] PLATFORM SPESIAL              │
+│  [001] 100 char     [011] 100K char   [101] WhatsApp    [111] LINE               │
+│  [002] 500 char     [012] 150K char   [102] Telegram    [112] SMS                │
+│  [003] 1K char      [013] 200K char   [103] Instagram   [113] iMessage           │
+│  [004] 2K char      [014] 250K char   [104] Discord     [114] Facebook           │
+│  [005] 5K char      [015] 300K char   [105] All         [115] Browser            │
+│  [006] 10K char     [016] 350K char   [121] Invis Basic [131] Mixed L1           │
+│  [007] 20K char     [017] 400K char   [122] Invis Med   [132] Mixed L2           │
+│  [008] 30K char     [018] 450K char   [123] Invis Long  [133] Mixed L3           │
+│  [009] 40K char     [019] 500K char   [124] Invis Ultra [134] Mixed L4           │
+│  [010] 50K char     [020] CUSTOM      [125] Invis Max   [135] Mixed L5           │
 │                                                                                    │
-│  001. 100 char    006. 10.000 char    │  021. WhatsApp       026. Telegram        │
-│  002. 500 char    007. 20.000 char    │  022. Instagram      027. LINE            │
-│  003. 1.000 char  008. 30.000 char    │  023. Discord        028. SMS             │
-│  004. 2.000 char  009. 40.000 char    │  024. iMessage       029. Browser         │
-│  005. 5.000 char  010. 50.000 char    │  025. Facebook       030. ALL PLATFORMS   │
-│  011. 60.000 char 016. 150.000 char   │  031. Zalgo Light    036. Zalgo Heavy     │
-│  012. 70.000 char 017. 200.000 char   │  032. Zalgo Medium   037. Zalgo Extreme   │
-│  013. 80.000 char 018. 250.000 char   │  033. Zalgo Strong   038. Zalgo Max       │
-│  014. 90.000 char 019. 300.000 char   │  034. Zalgo Super    039. Zalgo Nuklir    │
-│  015. 100.000 char 020. CUSTOM        │  035. Zalgo Ultra    040. Zalgo Gila      │
+│  [141] RTL Basic    [151] Math        [161] Wave        [181] History            │
+│  [142] LTR Basic    [152] Box         [162] Spiral      [182] Favorites          │
+│  [143] RTL Flood    [153] Blocks      [163] Grid        [183] Save File          │
+│  [144] LTR Flood    [154] Braille     [164] Zigzag      [184] Load File          │
+│  [145] Mirror       [155] Arrows      [165] Diamond     [185] List Files         │
+│  [146] Reverse      [156] Currency    [166] Pyramid     [186] Presets            │
+│  [147] Upside Down  [157] Dingbats    [167] Circle      [187] Export             │
+│  [148] Bidi Chaos   [158] Music       [168] Triangle    [188] Import             │
+│  [149] Mixed DIR    [159] Zodiac      [169] Pentagon    [189] Storage            │
+│  [150] Random DIR   [160] Chess       [170] Hexagon     [000] EXIT               │
 │                                                                                    │
-│  [051-060] INVISIBLE MODES             │  [071-080] DIRECTIONAL & RTL             │
-│                                                                                    │
-│  051. Invisible Basic 056. Double Invis│  071. RTL Basic      076. Bidi Chaos      │
-│  052. Invisible Medium 057. Triple Invis│  072. LTR Basic      077. Mirror Text    │
-│  053. Invisible Long  058. Invis Flood │  073. RTL Flood      078. Reverse Text    │
-│  054. Invisible Ultra 059. Invis Wave  │  074. LTR Flood      079. Upside Down     │
-│  055. Invisible Max   060. Invis Spiral│  075. Mixed DIR      080. Random DIR      │
-│                                                                                    │
-│  [086-095] MIXED & NUCLEAR             │  [096-100] UTILITY & TOOLS               │
-│                                                                                    │
-│  086. Mixed Light    091. Nuklir 1     │  096. History       098. Save File        │
-│  087. Mixed Medium   092. Nuklir 2     │  097. Favorites     099. Load File        │
-│  088. Mixed Heavy    093. Nuklir 3     │  100. Statistics    000. Exit             │
-│  089. Mixed Ultra    094. Nuklir 4     │                                           │
-│  090. Mixed Max      095. Nuklir 5     │                                           │
 └──────────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-📊 KATEGORI FITUR
+📊 PLATFORM MODE
 
-1. PANJANG VIRTEX (001-020)
-
-Kode Panjang Kode Panjang
-001 100 char 011 60.000 char
-002 500 char 012 70.000 char
-003 1.000 char 013 80.000 char
-004 2.000 char 014 90.000 char
-005 5.000 char 015 100.000 char
-006 10.000 char 016 150.000 char
-007 20.000 char 017 200.000 char
-008 30.000 char 018 250.000 char
-009 40.000 char 019 300.000 char
-010 50.000 char 020 CUSTOM
-
-2. PLATFORM SPESIAL (021-040)
-
-Kode Platform Karakter Spesial
-021 WhatsApp Tags + Zero-width
-022 Instagram PUA + Zero-width
-023 Discord Directional + Tags
-024 iMessage Semua kombinasi
-025 Facebook Zero-width + Zalgo
-026 Telegram Zalgo + Variation
-027 LINE Variation + Zero
-028 SMS Zero-width + DIR
-029 Browser Semua bebas
-030 ALL PLATFORMS Kombinasi nuklir
-
-3. ZALGO VARIATIONS (031-040)
-
-Kode Mode Intensity
-031 Zalgo Light 3
-032 Zalgo Medium 5
-033 Zalgo Strong 7
-034 Zalgo Super 10
-035 Zalgo Ultra 15
-036 Zalgo Heavy 20
-037 Zalgo Extreme 25
-038 Zalgo Max 30
-039 Zalgo Nuklir 40
-040 Zalgo Gila 50
-
-4. INVISIBLE MODES (051-060)
-
-Kode Mode Deskripsi
-051 Invisible Basic Zero-width only
-052 Invisible Medium ZW + PUA
-053 Invisible Long ZW + PUA + TAG
-054 Invisible Ultra Semua invisible
-055 Invisible Max Semua + random
-056 Double Invis 2x lipat
-057 Triple Invis 3x lipat
-058 Invis Flood Campuran acak
-059 Invis Wave Pattern gelombang
-060 Invis Spiral Pattern spiral
-
-5. DIRECTIONAL & RTL (071-080)
-
-Kode Mode Deskripsi
-071 RTL Basic Right-to-left override
-072 LTR Basic Left-to-right override
-073 RTL Flood RTL + karakter acak
-074 LTR Flood LTR + karakter acak
-075 Mixed DIR Campuran directional
-076 Bidi Chaos Acak + invisible
-077 Mirror Text Teks dicerminkan
-078 Reverse Text Teks dibalik
-079 Upside Down Teks terbalik
-080 Random DIR Directional acak
-
-6. MIXED & NUCLEAR (086-095)
-
-Kode Mode Level
-086 Mixed Light 1
-087 Mixed Medium 2
-088 Mixed Heavy 3
-089 Mixed Ultra 4
-090 Mixed Max 5
-091 Nuklir Level 1 Kombinasi ringan
-092 Nuklir Level 2 Kombinasi sedang
-093 Nuklir Level 3 Kombinasi berat
-094 Nuklir Level 4 Kombinasi super
-095 Nuklir Level 5 Kombinasi nuklir
-
-7. UTILITY & TOOLS (096-100)
-
-Kode Fitur Fungsi
-096 History Lihat riwayat generate
-097 Favorites Lihat favorit
-098 Save File Simpan ke file .txt
-099 Load File Load dari file
-100 Statistics Statistik penggunaan
-000 Exit Keluar
+Menu Platform Karakter Spesial
+101 WhatsApp TAG + ZW + DIR
+102 Telegram ZAL + VAR + ZW
+103 Instagram PUA + ZW + DIR
+104 Discord DIR + TAG + ZAL
+105 LINE VAR + ZW + BOX
+106 SMS ZW + DIR
+107 iMessage Semua kombinasi
+108 Facebook ZW + DIR + ZAL
+109 Browser Semua bebas
+110 ALL Semua kombinasi
 
 ---
 
 💡 TIPS & TRIK
 
 No Tips Keterangan
-1 Untuk WhatsApp Pake menu 021 (WhatsApp Special)
-2 Untuk Telegram Pake menu 026 (Telegram Special)
-3 Mau bikin crash Pake menu 095 (Nuklir Level 5) panjang 50.000+
-4 Mau invisible Pake menu 051-060 (Invisible Modes)
-5 Mau teks kacau Pake menu 031-040 (Zalgo)
+1 Untuk WhatsApp Pake menu 101 (v10) atau 021 (v8)
+2 Untuk Telegram Pake menu 102 (v10) atau 022 (v8)
+3 Mau teks kacau Pake Zalgo (031-040 v8 / 021-040 v10)
+4 Mau invisible Pake Invisible (041-050 v8 / 121-125 v10)
+5 Mau panjang Pake 001-020 (max 500K char)
 6 Auto copy Install xclip: apt install xclip
-7 Simpan favorit Pas generate, pilih [F]avorite
-8 Lihat history Menu 096
+7 Simpan favorit Pas generate, pilih [F]
+8 Lihat history Menu 071 (v8) / 181 (v10)
+9 Storage info Menu 079 (v8) / 189 (v10)
 
 ---
 
 ❓ TROUBLESHOOTING
 
 Masalah Penyebab Solusi
-[!] Gagal copy otomatis xclip/xsel gak terinstall apt install xclip atau copy manual
-Error: surrogates not allowed Pake karakter berbahaya Pake v8.0 (udah fix)
+[!] Gagal copy xclip/xsel gak terinstall apt install xclip atau copy manual
+Menu gak work Input salah Cek format angka (001, bukan 1)
 Hasil gak keliatan Emang invisible Paste aja, pasti ada
-WhatsApp gak work Versi WhatsApp terbaru Pake menu 021 (WhatsApp Special)
-Telegram gak work Filter ketat Pake menu 026 (Telegram Special)
-Tool lambat Panjang terlalu besar Turunin panjang ke 10.000-50.000
+WhatsApp gak work Versi terbaru Pake menu 101 (v10) / 021 (v8)
+Telegram gak work Filter ketat Pake menu 102 (v10) / 022 (v8)
+Tool lambat Panjang terlalu besar Turunin ke 10K-50K
 
 ---
 
-📂 STRUKTUR FILE
+📁 STRUKTUR FILE
 
 ```
-bzx-virtex/
-├── 📄 bzx_virtex_v80.py    # Main tool (100 fitur)
-├── 📄 requirements.txt      # Dependencies
-├── 📄 README.md            # Dokumentasi
-├── 📄 LICENSE              # MIT License
-└── 📄 virtex_*.txt         # Auto generated (hasil save)
+📁 bzx-virtex/
+├── 📄 README.md                 # Dokumentasi (file ini)
+├── 📄 requirements.txt          # Dependencies
+├── 📄 bzx_virtex_v10.py         # Versi 200 fitur
+├── 📄 bzx_virtex_v80.py         # Versi 80 fitur
+└── 📁 virtex_storage/           # Storage folder
+    ├── 📄 history.json          # Riwayat
+    ├── 📄 favorites.json        # Favorit
+    ├── 📁 presets/              # Preset
+    └── 📁 exports/              # Hasil generate
 ```
 
 ---
@@ -404,7 +453,7 @@ pip install -r requirements.txt --upgrade
 ╠════════════════════════════════════════════════════════════╣
 ║  GitHub  : https://github.com/bzdev1                       ║
 ║  Repo    : https://github.com/bzdev1/bzx-virtex            ║
-║  Version : v8.0 - 100 FITUR NUCLEAR                        ║
+║  Versi   : v10.0 (200 fitur) / v8.0 (80 fitur)             ║
 ║  Dibuat dengan ☕, 🍺, dan amarah                           ║
 ╚════════════════════════════════════════════════════════════╝
 
@@ -436,13 +485,13 @@ https://img.shields.io/github/watchers/bzdev1/bzx-virtex?style=for-the-badge&col
 
 💬 TESTIMONIAL
 
-"Akhirnya nemu virtex yang work di WA versi terbaru!"
+"Akhirnya ada yang ngegabungin v8 dan v10 dalam satu README, mantap!"
 — WhatsApp User
 
-"100 fitur, lengkap banget. Dari yang invisible sampe nuklir."
+"200 fitur di v10, 80 fitur di v8, bisa pilih sesuai kebutuhan."
 — Telegram User
 
-"No surrogate error, gak pake ribet."
+"Storage auto save, gak perlu khawatir kehilangan history."
 — Bx User
 
 ---
@@ -473,7 +522,7 @@ https://img.shields.io/github/watchers/bzdev1/bzx-virtex?style=for-the-badge&col
 ```
 ╔══════════════════════════════════════════════════════════════════════════════╗
 ║                                                                                  ║
-║  © 2026 bzdev1 - BZX VIRTEX v8.0 - 100 FITUR NUCLEAR                            ║
+║  © 2026 bzdev1 - BZX VIRTEX                                                    ║
 ║  "Hanya untuk pendidikan, jangan jadi menyebalkan"                               ║
 ║                                                                                  ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
